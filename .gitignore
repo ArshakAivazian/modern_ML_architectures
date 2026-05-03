@@ -212,7 +212,20 @@ tempCodeRunnerFile.py
 # Marimo
 marimo/_static/
 marimo/_lsp/
+
 __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Machine learning data (to prevent committing gigabyte-sized datasets)
+data/
+datasets/
+models/
+*.pt        # PyTorch weights
+*.pth       # PyTorch weights
+*.h5        # Keras/TensorFlow weights
+*.onnx      # ONNX weights
+
+# VS Code workspace settings
+.vscode/
